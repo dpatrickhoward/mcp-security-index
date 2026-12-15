@@ -1,0 +1,339 @@
+{
+  "observedAt": "2026-12-15T00:53:33Z",
+  "githubListTotal": 1343,
+  "githubListPages": 45,
+  "popularity": "Rank is the order on https://github.com/mcp?page=1. That page reported 1343 servers. Page 1 stargazer_count values were strictly descending, and page 2 started lower than page 1 ended. Stars are GitHub repository stars from the GitHub API at observedAt, not MCP install counts.",
+  "servers": [
+    {
+      "rank": 1,
+      "listStars": 201907,
+      "apiStars": 201917,
+      "nameWithOwner": "microsoft/markitdown",
+      "githubFullNameField": "io.github.microsoft/markitdown",
+      "githubApiNameField": "microsoft/markitdown",
+      "registryNameUsed": "",
+      "registryHttp": 404,
+      "displayName": "Markitdown",
+      "githubDescription": "Python tool for converting files and office documents to Markdown.",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-14T08:12:46Z",
+      "htmlUrl": "https://github.com/microsoft/markitdown",
+      "registryVersion": "",
+      "registryStatus": "",
+      "registryUpdatedAt": "",
+      "isLatest": null,
+      "repositoryUrl": "",
+      "repositorySource": "",
+      "registryDescription": "",
+      "packages": [],
+      "remotes": [],
+      "readmeCommandLines": "docker run --rm -i markitdown:latest \u003C ~/your-file.pdf \u003E output.md"
+    },
+    {
+      "rank": 2,
+      "listStars": 81913,
+      "apiStars": 81913,
+      "nameWithOwner": "netdata/netdata",
+      "githubFullNameField": "io.github.netdata/mcp-server",
+      "githubApiNameField": "io.github.netdata/mcp-server",
+      "registryNameUsed": "io.github.netdata/mcp-server",
+      "registryHttp": 200,
+      "displayName": "Netdata",
+      "githubDescription": "Full-stack observability \u00B7 Metrics \u00B7 Logs \u00B7 Traces \u00B7 Flows \u00B7 Topology \u00B7 Infrastructure \u00B7 APM \u00B7 NPM \u00B7 DBM \u00B7 RUM \u00B7 Synthetics \u00B7 Cloud \u00B7 AI SRE \u00B7 OpenTelemetry \u00B7 SNMP \u00B7 NetFlow/IPFIX/sFlow \u00B7 IPMI \u00B7 Redfish \u00B7 2000\u002B integrations",
+      "license": "GPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-12-15T00:16:04Z",
+      "htmlUrl": "https://github.com/netdata/netdata",
+      "registryVersion": "2.13.0",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-11-19T16:08:01.995333Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/netdata/netdata",
+      "repositorySource": "github",
+      "registryDescription": "Real-time infrastructure monitoring with metrics, logs, alerts, and ML-based anomaly detection.",
+      "packages": [],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://app.netdata.cloud/api/v1/mcp"
+        }
+      ],
+      "readmeCommandLines": ""
+    },
+    {
+      "rank": 3,
+      "listStars": 66419,
+      "apiStars": 66419,
+      "nameWithOwner": "upstash/context7",
+      "githubFullNameField": "io.github.upstash/context7",
+      "githubApiNameField": "io.github.upstash/context7",
+      "registryNameUsed": "io.github.upstash/context7",
+      "registryHttp": 200,
+      "displayName": "Context7",
+      "githubDescription": "Context7 Platform -- Up-to-date docs for AI agents",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-14T17:41:59Z",
+      "htmlUrl": "https://github.com/upstash/context7",
+      "registryVersion": "4.9.9",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-12-10T14:56:36.052413Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/upstash/context7",
+      "repositorySource": "github",
+      "registryDescription": "Up-to-date docs for AI agents",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@upstash/context7-mcp",
+          "version": "4.9.9",
+          "transport": "stdio"
+        },
+        {
+          "registryType": "mcpb",
+          "identifier": "https://github.com/upstash/context7/releases/download/mcpb-v4.9.9/context7.mcpb",
+          "version": "4.9.9",
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://mcp.context7.com/mcp"
+        }
+      ],
+      "readmeCommandLines": "npx ctx7 setup"
+    },
+    {
+      "rank": 4,
+      "listStars": 63655,
+      "apiStars": 63656,
+      "nameWithOwner": "ChromeDevTools/chrome-devtools-mcp",
+      "githubFullNameField": "io.github.ChromeDevTools/chrome-devtools-mcp",
+      "githubApiNameField": "io.github.ChromeDevTools/chrome-devtools-mcp",
+      "registryNameUsed": "io.github.ChromeDevTools/chrome-devtools-mcp",
+      "registryHttp": 200,
+      "displayName": "Chrome DevTools MCP",
+      "githubDescription": "Chrome DevTools for coding agents",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "pushedAt": "2026-12-14T10:00:19Z",
+      "htmlUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "registryVersion": "1.16.0",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-12-09T14:56:08.334036Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repositorySource": "github",
+      "registryDescription": "MCP server for Chrome DevTools",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "chrome-devtools-mcp",
+          "version": "1.16.0",
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [],
+      "readmeCommandLines": "\u0022command\u0022: \u0022npx\u0022,"
+    },
+    {
+      "rank": 5,
+      "listStars": 41031,
+      "apiStars": 41031,
+      "nameWithOwner": "microsoft/playwright-mcp",
+      "githubFullNameField": "io.github.microsoft/playwright-mcp",
+      "githubApiNameField": "microsoft/playwright-mcp",
+      "registryNameUsed": "io.github.microsoft/playwright-mcp",
+      "registryHttp": 200,
+      "displayName": "Playwright",
+      "githubDescription": "Playwright MCP server",
+      "license": "Apache-2.0",
+      "archived": false,
+      "pushedAt": "2026-12-14T10:34:50Z",
+      "htmlUrl": "https://github.com/microsoft/playwright-mcp",
+      "registryVersion": "0.0.86",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-11-18T18:58:24.162423Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/microsoft/playwright-mcp",
+      "repositorySource": "github",
+      "registryDescription": "Playwright Tools for MCP",
+      "packages": [
+        {
+          "registryType": "npm",
+          "identifier": "@playwright/mcp",
+          "version": "0.0.86",
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [],
+      "readmeCommandLines": "\u0022command\u0022: \u0022npx\u0022, || \u0022command\u0022: \u0022npx\u0022, || amp mcp add playwright -- npx @playwright/mcp@latest"
+    },
+    {
+      "rank": 6,
+      "listStars": 35276,
+      "apiStars": 35276,
+      "nameWithOwner": "github/github-mcp-server",
+      "githubFullNameField": "io.github.github/github-mcp-server",
+      "githubApiNameField": "io.github.github/github-mcp-server",
+      "registryNameUsed": "io.github.github/github-mcp-server",
+      "registryHttp": 200,
+      "displayName": "GitHub",
+      "githubDescription": "GitHub\u0027s official MCP Server",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-14T18:50:04Z",
+      "htmlUrl": "https://github.com/github/github-mcp-server",
+      "registryVersion": "2.3.0",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-11-24T15:20:41.943748Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/github/github-mcp-server",
+      "repositorySource": "github",
+      "registryDescription": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language.",
+      "packages": [
+        {
+          "registryType": "oci",
+          "identifier": "ghcr.io/github/github-mcp-server:2.3.0",
+          "version": "",
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://api.githubcopilot.com/mcp/"
+        }
+      ],
+      "readmeCommandLines": "claude mcp add github -e GITHUB_PERSONAL_ACCESS_TOKEN=$GITHUB_PAT -- docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server || docker run -i --rm \\ || docker run -i --rm \\"
+    },
+    {
+      "rank": 7,
+      "listStars": 32238,
+      "apiStars": 32241,
+      "nameWithOwner": "oraios/serena",
+      "githubFullNameField": "io.github.oraios/serena",
+      "githubApiNameField": "oraios/serena",
+      "registryNameUsed": "io.github.oraios/serena",
+      "registryHttp": 200,
+      "displayName": "Serena",
+      "githubDescription": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "license": "NOASSERTION",
+      "archived": false,
+      "pushedAt": "2026-12-14T21:40:42Z",
+      "htmlUrl": "https://github.com/oraios/serena",
+      "registryVersion": "1.5.3",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-05-26T19:08:05.780271Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/oraios/serena",
+      "repositorySource": "github",
+      "registryDescription": "A powerful toolkit for coding, providing semantic retrieval and editing capabilities.",
+      "packages": [
+        {
+          "registryType": "pypi",
+          "identifier": "serena-agent",
+          "version": "1.5.3",
+          "transport": "stdio"
+        }
+      ],
+      "remotes": [],
+      "readmeCommandLines": ""
+    },
+    {
+      "rank": 8,
+      "listStars": 30647,
+      "apiStars": 30649,
+      "nameWithOwner": "every-app/open-seo",
+      "githubFullNameField": "io.github.com.everyapp/openseo",
+      "githubApiNameField": "com.everyapp/openseo",
+      "registryNameUsed": "com.everyapp/openseo",
+      "registryHttp": 200,
+      "displayName": "OpenSEO",
+      "githubDescription": "Open source alternative to Semrush and Ahrefs",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-09T19:57:54Z",
+      "htmlUrl": "https://github.com/every-app/open-seo",
+      "registryVersion": "0.1.27",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-11-13T19:29:24.247733Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/every-app/open-seo",
+      "repositorySource": "github",
+      "registryDescription": "Keyword research, site audits, rank tracking and AI visibility for your AI agent.",
+      "packages": [],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://app.openseo.so/mcp"
+        }
+      ],
+      "readmeCommandLines": "npx skills add every-app/open-seo --skill simple-issue-description"
+    },
+    {
+      "rank": 9,
+      "listStars": 23684,
+      "apiStars": 23684,
+      "nameWithOwner": "Skyvern-AI/skyvern",
+      "githubFullNameField": "io.github.Skyvern-AI/skyvern",
+      "githubApiNameField": "io.github.Skyvern-AI/skyvern",
+      "registryNameUsed": "io.github.Skyvern-AI/skyvern",
+      "registryHttp": 200,
+      "displayName": "Skyvern",
+      "githubDescription": "Automate browser based workflows with AI",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "pushedAt": "2026-12-15T00:00:12Z",
+      "htmlUrl": "https://github.com/Skyvern-AI/skyvern",
+      "registryVersion": "1.0.23",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-03-13T03:08:33.117806Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/Skyvern-AI/skyvern",
+      "repositorySource": "github",
+      "registryDescription": "AI-powered browser automation \u2014 navigate, click, fill forms, and extract data from any website.",
+      "packages": [],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://api.skyvern.com/mcp/"
+        }
+      ],
+      "readmeCommandLines": ""
+    },
+    {
+      "rank": 10,
+      "listStars": 20850,
+      "apiStars": 20853,
+      "nameWithOwner": "apify/apify-mcp-server",
+      "githubFullNameField": "io.github.com.apify/apify-mcp-server",
+      "githubApiNameField": "com.apify/apify-mcp-server",
+      "registryNameUsed": "com.apify/apify-mcp-server",
+      "registryHttp": 200,
+      "displayName": "Apify",
+      "githubDescription": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.",
+      "license": "MIT",
+      "archived": false,
+      "pushedAt": "2026-12-14T13:29:11Z",
+      "htmlUrl": "https://github.com/apify/apify-mcp-server",
+      "registryVersion": "0.25.0",
+      "registryStatus": "active",
+      "registryUpdatedAt": "2026-12-14T12:01:38.830828Z",
+      "isLatest": true,
+      "repositoryUrl": "https://github.com/apify/apify-mcp-server",
+      "repositorySource": "github",
+      "registryDescription": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store \u26A1",
+      "packages": [],
+      "remotes": [
+        {
+          "type": "streamable-http",
+          "url": "https://mcp.apify.com/"
+        }
+      ],
+      "readmeCommandLines": "\u003Csummary\u003E\u003Cb\u003ELocal stdio (npx)\u003C/b\u003E\u003C/summary\u003E || \u0022command\u0022: \u0022npx\u0022, || If you\u0027ve run \u0060apify login\u0060, the server can also read the token saved by the Apify CLI. Run \u0060npx @apify/actors-mcp-server --help\u0060 for all options."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+src/
+build-scorecard.ps1
+data/status.txt
+data/smoke.log
+data/github-mcp-page1.json
+data/github-mcp-top10.json
+data/latest-servers.jsonl
+*.log

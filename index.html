@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MCP registry evidence</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; font: 16px/1.45 "Segoe UI", sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px; }
+h1 { font-size: 28px; margin-bottom: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid #999; }
+.mono { font-family: Consolas, ui-monospace, monospace; font-size: 12px; word-break: break-all; }
+.rating { font-weight: 700; }
+.small { font-size: 13px; }
+.wrap { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>MCP registry evidence</h1>
+<p>null_sentinel. Methodology NS-MCP-INDEX-0.1.</p>
+<p>This page publishes evidence from two reads. Every server named here is <span class="rating">UNRATED</span>. A row on this page is not a certification, an attestation, a penetration test, or a compliance determination. UNRATED means the stored evidence is not sufficient for a safety rating. It does not mean a server is safe, unsafe, malicious, or compliant.</p>
+<p>The 400-row sample is on <a href="scorecard.html">scorecard.html</a>.</p>
+
+<h2>Census</h2>
+<p>One walk of the official registry, <span class="mono">GET /v0.1/servers?limit=100&amp;version=latest</span>, finished at <span class="mono">2026-12-15T00:31:10Z</span>.</p>
+<table>
+<thead><tr><th>Measure</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>Registry build</td><td>version 1.8.31, commit <span class="mono">cdab17310b1c5c981d13e89aa48e8a925e8aade1</span>, build time <span class="mono">2026-12-14T10:58:15Z</span></td></tr>
+<tr><td>Latest rows read</td><td>92740 across 928 pages</td></tr>
+<tr><td>Status</td><td>active 91329, deprecated 1411</td></tr>
+<tr><td><span class="mono">isLatest</span></td><td>true on all 92740 rows</td></tr>
+<tr><td>GitHub-identified</td><td>62512</td></tr>
+<tr><td>Not GitHub-identified</td><td>30228</td></tr>
+<tr><td>Name starts with <span class="mono">io.github.</span></td><td>47662</td></tr>
+<tr><td><span class="mono">repository.source</span> github</td><td>56408</td></tr>
+<tr><td>Repository host github.com</td><td>56408</td></tr>
+<tr><td>GitHub-identified with a package</td><td>31785</td></tr>
+<tr><td>GitHub-identified remote-only</td><td>30207</td></tr>
+<tr><td>Registry metrics gauge at the start of the walk</td><td>64938 (<span class="mono">mcp_registry_ai_catalog_entries</span>, mode reader). That gauge is not the latest-row count.</td></tr>
+</tbody>
+</table>
+<p>A latest row is GitHub-identified when the name starts with <span class="mono">io.github.</span>, or <span class="mono">repository.source</span> is github, or the repository URL host is github.com or www.github.com. A row can match more than one of those tests.</p>
+<p>The sample is 400 GitHub-identified rows drawn by reservoir sampling (Algorithm R), seed 20261214. Each GitHub-identified row had inclusion probability 400/62512. The table in <a href="scorecard.html">scorecard.html</a> is sorted by name after the draw. The sample file is <span class="mono">data/sample-github.jsonl</span>. Its SHA-256, including trailing newlines, is <span class="mono">e2cbd6607cb222a8bc0eacc97da03f8f7051775c8da840ce2391dc9bc8bbe01c</span>. That hash is of the stored lines. It is not a hash of a package, a repository, or the upstream registry document. The census record is <span class="mono">data/pull.json</span>.</p>
+<p>Eight stored extracts were truncated by the field caps (title 300 characters, description 2000). The visible scorecard cuts titles at 120 characters and descriptions at 180. The line hash covers the stored line.</p>
+<p>The registry moderation policy fetched with this walk says the registry does not make guarantees about moderation and that consumers should assume minimal-to-no moderation.</p>
+
+<h2>How the top ten were chosen</h2>
+<p>Rank is the order on <a href="https://github.com/mcp?page=1">https://github.com/mcp?page=1</a> at <span class="mono">2026-12-15T00:53:33Z</span>. That list reported 1343 servers across 45 pages. Page 1 stargazer_count values were strictly descending, and page 2 started lower than page 1 ended. Stars in the table are GitHub repository stars from the GitHub API at that time, not MCP install counts. API star counts differed from the list by at most 10 and did not change the order.</p>
+<p>Stars count the whole repository. For MarkItDown, Netdata, OpenSEO, and Skyvern, the GitHub description is the product, so the star count is the product repository.</p>
+<p>This ten is not the 400-row sample, not page 1 of the official registry (that page is alphabetical and starts at <span class="mono">ac.compare/air-conditioners</span>), and not the 62512 GitHub-identified official rows. A high-star repository that GitHub has not placed on <span class="mono">https://github.com/mcp</span> is outside this ten. The official list API has no popularity field.</p>
+<p>The evidence for each row is <span class="mono">data/top10.json</span>: the GitHub list fields, a GitHub API repository read, one official-registry GET, and at most three README lines that matched npx, uvx, docker run, pnpm dlx, or bunx. Each captured line is at most 180 characters. No package was downloaded. No remote MCP endpoint was contacted. tools/list was not called. mcp-guard was not run.</p>
+
+<h2>The ten</h2>
+<div class="wrap">
+<table>
+<thead><tr><th>Rank</th><th>Repository</th><th>API stars</th><th>Official registry name</th><th>Version</th><th>Package on the registry record</th><th>Remote (text)</th><th>License</th><th>Rating</th></tr></thead>
+<tbody>
+<tr>
+<td>1</td>
+<td class="mono"><a href="https://github.com/microsoft/markitdown">microsoft/markitdown</a></td>
+<td>201917</td>
+<td>HTTP 404 for both names GitHub supplied</td>
+<td></td>
+<td></td>
+<td></td>
+<td>MIT</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>2</td>
+<td class="mono"><a href="https://github.com/netdata/netdata">netdata/netdata</a></td>
+<td>81913</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.netdata%2Fmcp-server/versions/2.13.0">io.github.netdata/mcp-server</a></td>
+<td>2.13.0 active</td>
+<td>none</td>
+<td class="mono">streamable-http https://app.netdata.cloud/api/v1/mcp</td>
+<td>GPL-3.0</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>3</td>
+<td class="mono"><a href="https://github.com/upstash/context7">upstash/context7</a></td>
+<td>66419</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.upstash%2Fcontext7/versions/4.9.9">io.github.upstash/context7</a></td>
+<td>4.9.9 active</td>
+<td class="mono">npm @upstash/context7-mcp 4.9.9 stdio; mcpb context7.mcpb 4.9.9 stdio</td>
+<td class="mono">streamable-http https://mcp.context7.com/mcp</td>
+<td>MIT</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>4</td>
+<td class="mono"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">ChromeDevTools/chrome-devtools-mcp</a></td>
+<td>63656</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.ChromeDevTools%2Fchrome-devtools-mcp/versions/1.16.0">io.github.ChromeDevTools/chrome-devtools-mcp</a></td>
+<td>1.16.0 active</td>
+<td class="mono">npm chrome-devtools-mcp 1.16.0 stdio</td>
+<td></td>
+<td>BSD-3-Clause</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>5</td>
+<td class="mono"><a href="https://github.com/microsoft/playwright-mcp">microsoft/playwright-mcp</a></td>
+<td>41031</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.microsoft%2Fplaywright-mcp/versions/0.0.86">io.github.microsoft/playwright-mcp</a></td>
+<td>0.0.86 active</td>
+<td class="mono">npm @playwright/mcp 0.0.86 stdio</td>
+<td></td>
+<td>Apache-2.0</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>6</td>
+<td class="mono"><a href="https://github.com/github/github-mcp-server">github/github-mcp-server</a></td>
+<td>35276</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.github%2Fgithub-mcp-server/versions/2.3.0">io.github.github/github-mcp-server</a></td>
+<td>2.3.0 active</td>
+<td class="mono">oci ghcr.io/github/github-mcp-server:2.3.0 (version field empty) stdio</td>
+<td class="mono">streamable-http https://api.githubcopilot.com/mcp/</td>
+<td>MIT</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>7</td>
+<td class="mono"><a href="https://github.com/oraios/serena">oraios/serena</a></td>
+<td>32241</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.oraios%2Fserena/versions/1.5.3">io.github.oraios/serena</a></td>
+<td>1.5.3 active</td>
+<td class="mono">pypi serena-agent 1.5.3 stdio</td>
+<td></td>
+<td>NOASSERTION</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>8</td>
+<td class="mono"><a href="https://github.com/every-app/open-seo">every-app/open-seo</a></td>
+<td>30649</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.everyapp%2Fopenseo/versions/0.1.27">com.everyapp/openseo</a></td>
+<td>0.1.27 active</td>
+<td>none</td>
+<td class="mono">streamable-http https://app.openseo.so/mcp</td>
+<td>MIT</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>9</td>
+<td class="mono"><a href="https://github.com/Skyvern-AI/skyvern">Skyvern-AI/skyvern</a></td>
+<td>23684</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Skyvern-AI%2Fskyvern/versions/1.0.23">io.github.Skyvern-AI/skyvern</a></td>
+<td>1.0.23 active</td>
+<td>none</td>
+<td class="mono">streamable-http https://api.skyvern.com/mcp/</td>
+<td>AGPL-3.0</td>
+<td class="rating">UNRATED</td>
+</tr>
+<tr>
+<td>10</td>
+<td class="mono"><a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a></td>
+<td>20853</td>
+<td class="mono"><a href="https://registry.modelcontextprotocol.io/v0.1/servers/com.apify%2Fapify-mcp-server/versions/0.25.0">com.apify/apify-mcp-server</a></td>
+<td>0.25.0 active</td>
+<td>none</td>
+<td class="mono">streamable-http https://mcp.apify.com/</td>
+<td>MIT</td>
+<td class="rating">UNRATED</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="small">NOASSERTION is the SPDX identifier the GitHub API returned for Serena. None of the ten repositories were archived at the API read. The nine registry hits have isLatest true. Remote URLs are text.</p>
+
+<h2>Observations</h2>
+<p>These are observations about the records above. They are not grades.</p>
+<ol>
+<li><strong>MarkItDown is on GitHub's MCP list and absent from the official registry under the names GitHub supplied.</strong> GET of <span class="mono">io.github.microsoft/markitdown</span> and <span class="mono">microsoft/markitdown</span> both returned HTTP 404, rechecked after the table was built. A registry search for markitdown with version=latest returned <span class="mono">com.pagespool/markitdown</span> 1.0.4, <span class="mono">io.github.majiayu000/markitdown-rs</span> 0.2.1, and <span class="mono">io.github.quickdraw84/markitdown-mcp</span> 0.1.0. It did not return <span class="mono">io.github.microsoft/markitdown</span>. The captured README line is <span class="mono">docker run --rm -i markitdown:latest &lt; ~/your-file.pdf &gt; output.md</span>. That line is a converter invocation. The API star count, 201917, is the MarkItDown project.</li>
+<li><strong>Two list rows needed a different official name than GitHub's full_name field.</strong> For OpenSEO, <span class="mono">io.github.com.everyapp/openseo</span> did not resolve. The record that returned HTTP 200 is <span class="mono">com.everyapp/openseo</span> 0.1.27. For Apify, <span class="mono">io.github.com.apify/apify-mcp-server</span> did not resolve. The record that returned HTTP 200 is <span class="mono">com.apify/apify-mcp-server</span> 0.25.0. GitHub's api_name field held those working names.</li>
+<li><strong>Where a package version field is present, it matches the registry version.</strong> Context7 npm and mcpb are both 4.9.9. <span class="mono">chrome-devtools-mcp</span> is 1.16.0. <span class="mono">@playwright/mcp</span> is 0.0.86. <span class="mono">serena-agent</span> is 1.5.3. The GitHub MCP server OCI identifier is <span class="mono">ghcr.io/github/github-mcp-server:2.3.0</span>. The tag matches registry version 2.3.0. The package version field on that record is empty. The identifier is a tag, not an image digest.</li>
+<li><strong>Four of the nine registry hits list a remote and no package:</strong> Netdata, OpenSEO, Skyvern, and Apify. Context7 and the GitHub MCP server list both a package and a remote.</li>
+<li><strong>One captured README line names @latest while the registry record names a version.</strong> Playwright's registry package is <span class="mono">@playwright/mcp</span> 0.0.86. One captured line is <span class="mono">amp mcp add playwright -- npx @playwright/mcp@latest</span>. Two other captured Playwright lines are only <span class="mono">&quot;command&quot;: &quot;npx&quot;,</span>.</li>
+<li><strong>The other captured command lines are fragments, not install audits.</strong> Chrome DevTools captured only <span class="mono">&quot;command&quot;: &quot;npx&quot;,</span>. Context7 captured <span class="mono">npx ctx7 setup</span>, which is a different command name from the npm package <span class="mono">@upstash/context7-mcp</span>. The GitHub MCP server captured <span class="mono">claude mcp add github -e GITHUB_PERSONAL_ACCESS_TOKEN=$GITHUB_PAT -- docker run -i --rm -e GITHUB_PERSONAL_ACCESS_TOKEN ghcr.io/github/github-mcp-server</span> and two continuation lines that begin <span class="mono">docker run -i --rm \</span>. The captured line has no image tag. The registry identifier includes <span class="mono">:2.3.0</span>. OpenSEO captured <span class="mono">npx skills add every-app/open-seo --skill simple-issue-description</span>, which is not an MCP package install. Apify captured a summary line &quot;Local stdio (npx)&quot;, <span class="mono">&quot;command&quot;: &quot;npx&quot;,</span>, and a sentence that names <span class="mono">npx @apify/actors-mcp-server --help</span> with no version on that line. The Apify registry record lists no package. Netdata, Serena, and Skyvern had no matching command line in the capture.</li>
+<li><strong>Registry updatedAt is earlier than the repository pushedAt for every hit.</strong> The wide gaps are Serena (<span class="mono">2026-05-26T19:08:05.780271Z</span> against a push at <span class="mono">2026-12-14T21:40:42Z</span>) and Skyvern (<span class="mono">2026-03-13T03:08:33.117806Z</span> against a push at <span class="mono">2026-12-15T00:00:12Z</span>). No content diff was taken. A timestamp gap is not a finding that the registry record and the repository disagree.</li>
+</ol>
+
+<h2>What this read did not do</h2>
+<p>Packages were not downloaded. Source was not inspected beyond the short README lines above. Remote MCP endpoints were not contacted. tools/list was not called. mcp-guard was not run. No letter grade was assigned. Coverage of the registry is not a safety score.</p>
+
+<h2>Counts other sites display</h2>
+<p>These are the numbers those pages displayed when read for this repository. They are not recounts, and they are not reconciled with 92740.</p>
+<ul>
+<li><a href="https://www.mcpwatch.io">mcpwatch</a> displayed 90559 servers graded daily, last run dated 2026-12-14, with grade counts A 85361, B 5067, C 69, D 57, F 5.</li>
+<li><a href="https://index.canopii.dev/">Canopii Trust Index</a> displayed 93992 servers listed and 75193 scored, with grade counts A 19598, B 28637, C 3181, D 19625, F 4152, plus 20419 unverifiable.</li>
+<li><a href="https://nirberko.github.io/otter/">otter</a> displayed 81770 servers, 2501 danger, 4258 warn, scanner v1.6.0.</li>
+<li><a href="https://mcpgrade.dev">MCPgrade</a> displayed 31103 servers, with grade counts A 1697, B 19538, C 3427, D 744, F 54, and 5643 insufficient.</li>
+<li>DevToolHub's article <a href="https://devtoolhub.com/mcp-registry-by-the-numbers/">The MCP Registry, By the Numbers</a> reports 85111 unique servers on 7 December 2026, from a /v0/servers walk that kept isLatest. That is their snapshot, eight days before the census in this repository.</li>
+</ul>
+<p>The grade piles on those pages do not match each other. This repository does not copy their scores.</p>
+
+<h2>License</h2>
+<p>Apache License 2.0. See LICENSE.</p>
+</main>
+</body>
+</html>
